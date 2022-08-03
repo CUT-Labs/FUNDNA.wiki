@@ -1,8 +1,10 @@
 Quick Links: \
 [University of Kentucky](https://uky.edu/) \
 [Project Website](http://salehi.engr.uky.edu/) \
+ \
 [Software Installation]() \
 [Software Usage]() \
+ \
 [Contributing to the Project]() \
 [Program Documentation]()
 
