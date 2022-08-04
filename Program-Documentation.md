@@ -58,28 +58,38 @@ This is where explanations of what methods and algorithms will be.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.&nbsp;&nbsp; Initialize and position buttons, entries, labels, and images. \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.&nbsp;&nbsp; Make window resizeable. \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.&nbsp;&nbsp; Begin GUI loop. \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A
 
 ## `Function.py`
 #### Class Variables (Global)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Global variables initialized in self.__init__(). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** NoneType->Graph `circuit`, NoneType->Dict `horner_coeffs`, NoneType->Dict `doubleNAND_coeffs`, NoneType->Dict `poli_coeffs`, NoneType->Dict `taylor_coeffs`, NoneType->str `taylorString`, NoneType->str `rearrangeString`, NoneType->str `CRN`, NoneType->str `traceString`, float `traceValue`, NoneType->RearrangeType `rearrangeType`, Lambda Function `function`, int `point`, int `order`, FuncType `functype`, str `title`, str `variable \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** Set defaults in initialization, then as coefficients, graphs, and CRNs are generated, they'll be set to their correct values. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A, global variables
 
 #### `generateCoeffs()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Generates taylor series, polynomial, and rearrangement coefficients and prints its findings. This step determines type of rearrangement. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** Dict `taylor_coeffs` (global), Dict `poli_coeffs` (global), str `taylorString` (global), RearrangementType `rearrangementType` (global), str `rearrangementString` (global), Dict `horner_coeffs` (global), Dict `doubleNAND_coeffs` (global) \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;&nbsp; Determine Taylor Coefficients, print findings. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;&nbsp; Determine Polynomial Coefficients, print findings. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.&nbsp;&nbsp; Generate polynomial string (`taylorString`). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.&nbsp;&nbsp; Determine Rearrangement Type. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.&nbsp;&nbsp; Generate rearrangement coefficients (either Horner's or Double-NAND), print findings. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.&nbsp;&nbsp; Generate rearrangement string. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A, sets global variables.
 
 #### `determineRearrangement()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Determines which rearrangement conditions the given function satisfies. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** Dict `fixedPoliCoeffs` (local), int (acting as bool) `alternatingSign` (local), int (acting as bool) `decreasingCoeffs` (local), int (acting as bool) `decreasingCoeffs` (local), int (acting as bool) `allPositive` (local), float `poli_total` (local), float `lastValue` (local) \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;&nbsp; Determine total of all polynomial coefficients. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;&nbsp; Determine if the polynomial is all positive. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.&nbsp;&nbsp; Determine if the polynomial coefficients are decreasing. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.&nbsp;&nbsp; Determine if the polynomial is alternating signs (skips test if all positive). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.&nbsp;&nbsp; If 0 <= coefficient total <= 1 and all coefficients are positive, assign Double NAND Replacement. if the coefficients are decreasing and alternating signs, assign Horner's Expansion. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.&nbsp;&nbsp; Otherwise send Unknown error through `gui.py`. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** RearrangementType.DOUBLE_NAND, RearrangementType.HORNER, or RearrangementType.UNKNOWN
 
 #### `generateCircuit()`
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
