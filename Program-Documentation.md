@@ -92,46 +92,50 @@ This is where explanations of what methods and algorithms will be.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** RearrangementType.DOUBLE_NAND, RearrangementType.HORNER, or RearrangementType.UNKNOWN
 
 #### `generateCircuit()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Generates a circuit diagram for the given function. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** RearrangeType `rearrangeType` (global), Graph `circuit` (global)\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;&nbsp; If Double-NAND rearrangement, calculate Util.doubleNAND_to_circuit(). If Horner's Expansion, calculate Util.horner_to_circuit(). (The GUI uses the `self.circuit = ...` to store and `function.circuit` to load the circuit diagram) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;&nbsp; If rearrangement type is known (i.e., not unknown), display the generated graph to the user (this is ***NOT*** done through the GUI). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** Produces the generated graph to the user. No value is returned, however.
 
 #### `generateReactions()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Using the generated circuit diagram, generate a chemical reaction network (sequence). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** RearrangementType `rearrangementType` (global), str `CRN` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If rearrangement type is known (i.e., not unknown), generate the CRN using Util.make_reactions(). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A, sets a global variable.
 
 #### `generateTrace()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Find an estimated value for the function at the given point. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** RearrangementType `rearrangementType` (global), str `traceString` (global), int `x` (local), int `point` (global), float `traceValue` (global) \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;&nbsp; Determine traceString (rearrangementString, but forcing "x" to be the variable). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;&nbsp; Set `x` to the value of the function's point specification and evaluate the string to generate the trace. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A, sets a global variable.
 
 #### `isSinusoidal()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Checks if the function's type is Sinusoidal. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** FuncTypes `functype` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If the function type is SINE, COSINE, or SINUSOIDAL, return true. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** int either 1 (true) or 0 (false).
 
 #### `isExponential()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Checks if the function's type is Exponential. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** FuncTypes `functype` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If the function type is EXPONENTIAL, return true. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** int either 1 (true) or 0 (false).
 
 #### `isLogarithmic()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Checks if the function's type is Logarithmic. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** FuncTypes `functype` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If the function type is LOGARITHMIC, return true. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** int either 1 (true) or 0 (false).
 
 #### `isPolynomial()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Checks if the function's type is a polynomial. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** FuncTypes `functype` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If the function type is POLYNOMIAL, return true. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** int either 1 (true) or 0 (false).
 
 
 ## `Util.py`
