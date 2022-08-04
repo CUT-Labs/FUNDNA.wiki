@@ -4,45 +4,60 @@ This is where explanations of what methods and algorithms will be.
 # Main classes and utility methods
 ## `gui.py`
 #### `relative_to_assets(path: str) -> Path`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Takes a string and appends the correct path to the assets folder (containing images) to the string input. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** str `ASSETS_PATH` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** N/A \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** Str, path relative to assets.
 
 #### `updateVariables()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Receives input from the fields of the GUI and updates the global variables associated with them. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** str `functionStr` (global), str `variable` (global), int `point` (global), int `power` (global), str `lExpress` (global), lambdaFunction `lFunc` (global)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** Assigns each variable and prints the result in console log. lExpress is assigned as `"lambda " + variable + ": " + functionStr`, then `eval(lExpress)` is used to generate a lambda function for the input function. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A
 
 #### `calculate()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Calculates polynomials and generates graph and CRN. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** _**TODO**_ \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;&nbsp; Updates global variables. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;&nbsp; Determines FuncTypes value. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.&nbsp;&nbsp; Sets global Function class variable. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.&nbsp;&nbsp; Generates Polynomial and Rearrangement Coefficients. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.&nbsp;&nbsp; Generates Circuit Diagram (NetworkX). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.&nbsp;&nbsp; Generates the Chemical Reaction Network (CRN). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.&nbsp;&nbsp; Determines the Maclaurin Series and Rearrangement Strings and displays them on GUI. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.&nbsp;&nbsp; Traces the function to find the expected value and displays it on the GUI. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.&nbsp;&nbsp; Displays the Chemical Reaction Network (CRN) on the GUI. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.&nbsp;&nbsp; Displays the Circuit Diagram on the GUI. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A, everything is done through global variables.
 
 #### `clearEq()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Clears the equation field in the GUI (button press). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** Tkinter Entry `entry_4` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** Delete from position 0 to end of input string. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A
 
 #### `insertVar()`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Insert a variable into the equation field in the GUI (button press). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** Tkinter Entry `entry_4` (global), str `variable` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** Insert at current cursor position. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A
 
 #### `insertButton(button)`
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Inserts something into the equation field in the GUI (button press). \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** Object `button` (pass by value), Tkinter Entry `entry_4` (global) \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** `button` variable is validated to a corresponding button on the GUI. When pressed, it will add what that button says into the equation field in the GUI. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** N/A
 
 #### Misc Algorithms/Programming
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Back-bone generation of the GUI. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** Tkinter Window `window` (global), Tkinter Canvas `canvas` (global), Tkinter Button `button_{1-33}` (global), PhotoImage `button_image_{1-33}` (global), Tkinter Entry `entry_{1-8}` (global), PhotoImage `entry_image_{1-8}` (global), PhotoImage `image_{1-3}` (global), PhotoImage `image_image_3` (global) \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.&nbsp;&nbsp; Initialize Tkinter window. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.&nbsp;&nbsp; Initialize Tkinter canvas and attach to window. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.&nbsp;&nbsp; Initialize and position buttons, entries, labels, and images. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.&nbsp;&nbsp; Make window resizeable. \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.&nbsp;&nbsp; Begin GUI loop. \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
