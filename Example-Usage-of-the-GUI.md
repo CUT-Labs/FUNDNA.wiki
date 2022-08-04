@@ -13,10 +13,10 @@
 
 ### Gained Results:
 #### Maclaurin Series Estimation ("Truncated Maclaruin Series" in Expected Results section):
-![image](https://i.gyazo.com/a0c666e23c31024e4b5097f626d550e0.png)
+* ![image](https://i.gyazo.com/a0c666e23c31024e4b5097f626d550e0.png)
 
 #### Rearranged Equation ("Reformatted Using Equation" in Expected Results section):
-![image](https://user-images.githubusercontent.com/12401685/182916840-3761c7da-7709-4020-aea2-741234a5a83e.png)
+* ![image](https://user-images.githubusercontent.com/12401685/182916840-3761c7da-7709-4020-aea2-741234a5a83e.png)
 
 #### Generated Circuit (under equations in the Expected Results section):
 * This shows a generated NetworkX graph of a circuit diagram in which there are 2 inputs and 1 output for each gate (Orange) with constants and variables as inputs (Yellow). For example, gate G1 shows input X NAND 0.2 (which is 1/5 in the Expected Results section) and output to gate G2. Following that, gate G2 uses the output of G1 to AND it with 0.2498 (estimate of 1/4 in the Expected Results section). This process continues to get to the yellow output, f(x).
