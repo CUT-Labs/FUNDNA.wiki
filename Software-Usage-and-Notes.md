@@ -21,7 +21,11 @@ Example Functions:
 > sec(x)-1 \
 > cosh(x)-1
 
-* When utilizing the GUI, it is strongly recommended using `x` as a variable, however it has support as long as you indicate which variable will be used.
+* You can use polynomials, but make sure to use the correct Python Lambda Syntax.
+  - EXAMPLE: \
+    `4/5 + x/15 + x^2/10` transforms into `(4/5) + (1/15)*x + (1/10)*x**2`
+
+* When utilizing the GUI, it is strongly recommended to use `x` as a variable, however, it has support as long as you indicate which variable will be used.
   * ***The GUI has support for single-variable functions, not multi-variable ones.***
 
 * Point estimations should be 0 or 1 only, otherwise the results will be inaccurate or will throw an exception.
