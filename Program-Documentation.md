@@ -4,228 +4,251 @@ This is where explanations of what methods and algorithms will be.
 # Main classes and utility methods
 ## `gui.py`
 #### `relative_to_assets(path: str) -> Path`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `updateVariables()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `calculate()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `clearEq()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `insertVar()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `insertButton(button)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### Misc Algorithms/Programming
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
 
 ## `Function.py`
 #### Class Variables (Global)
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `generateCoeffs()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `determineRearrangement()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `generateCircuit()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `generateReactions()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `generateTrace()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `isSinusoidal()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `isExponential()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `isLogarithmic()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `isPolynomial()`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
 ## `Util.py`
 ### Polynomial Strings
 #### `taylorToPolyStr(func, forceX)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `doubleNANDFunctionToStr(func, forceX)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `hornerFunctionToStr(func, forceX)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
 ### Coefficient Generators
 #### `make_taylor_coeffs(func)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `expand_binomial(point, n)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `make_polynomial(func)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `ignore_small_coeffs(coeffs, ignore_th=1e-4)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `make_horner(func)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `make_doubleNAND(func)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
 ### Create NetworkX "gates"
 #### `AddBaseGate(graph, gateIndex, gateType, val1Type, value1, val2Type, val2)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `AddGateFromGate(graph, prevGateType, prevGateIndex, newGateIndex, gateType, valType, value)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
 ### Generating Circuits
 #### `doubleNAND_to_circuit(func)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `horner_to_circuit(func)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
 ### Misc Circuits
 #### `removeFrivolous(graph)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `show_graph(func)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
 ### Generating Chemical Reaction Networks (CRNs)
 #### `make_reactions(graph)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 #### `make_reaction(gate_type, input_substances, output_substances, gateName)`
-**Description:** \
-**Variables:** \
-**General Algorithm (_if applicable_):** \
-**Returns (_if anything_):** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** \
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** 
 
 
 # Useful Enums
 ## `FuncTypes.py`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** This enum class houses types of polynomial rearrangement such as `FuncTypes.SINUSOIDAL` and `FuncTypes.EXPONENTIAL`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** `SINE`, `COSINE`, `SINUSOIDAL`, `EXPONENTIAL`, `LOGARITHMIC`, `POLYNOMIAL`
+#### FuncTypes.isIn(self):
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If the input is a member of the enum class, return 1 (true); otherwise return 0 (false).\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** int, 1 (true) or 0 (false).
+
 ## `GateTypes.py`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** This enum class houses types of polynomial rearrangement such as `GateTypes.NAND` and `GateTypes.AND`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** `NAND`, `AND`, `BNAND`, `BAND`, `MUX` (implementation of BNAND, BAND, and MUX are todo in the future)
+#### GateTypes.isIn(self):
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If the input is a member of the enum class, return 1 (true); otherwise return 0 (false).\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** int, 1 (true) or 0 (false).
+
 ## `NotGateTypes.py`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** This enum class houses types of polynomial rearrangement such as `NotGateTypes.INPUT` and `NotGateTypes.CONSTANT`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** `INPUT`, `OUTPUT`, `CONSTANT`, `INTERMEDIATE`
+#### NotGateTypes.isIn(self):
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If the input is a member of the enum class, return 1 (true); otherwise return 0 (false).\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** int, 1 (true) or 0 (false).
+
 ## `RearrangeType.py`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** This enum class houses types of polynomial rearrangement such as `RearrangeType.HORNER` and `RearrangeType.DOUBLE_NAND`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Variables:** `HORNER`, `DOUBLE_NAND`, `UNKNOWN`
+#### RearrangeType.isIn(self):
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**General Algorithm (_if applicable_):** If the input is a member of the enum class, return 1 (true); otherwise return 0 (false).\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Returns (_if anything_):** int, 1 (true) or 0 (false).
