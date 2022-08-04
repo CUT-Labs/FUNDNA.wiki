@@ -1,8 +1,8 @@
-### Function to Chemical Reaction Network Designer
+## Function to Chemical Reaction Network Designer
 This project uses DNA as logic gates to create a Chemical Reaction Network (CRN) that allows us to compute values of different mathematical functions.
 
 ### Background Scholarly Articles:
-* Project Basis and Horner's Expansion Scholarly Article: https://www.nature.com/articles/s41598-018-26709-6 \
+* Project Basis and Horner's Expansion Scholarly Article: https://www.nature.com/articles/s41598-018-26709-6
 * Double-NAND Expansion Scholarly Article DOI: http://dx.doi.org/10.1145/3060403.3060410
 
 > Project Lead \
