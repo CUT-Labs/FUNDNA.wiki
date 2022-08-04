@@ -4,8 +4,8 @@ Quick Links: \
  \
 [Software Installation](https://github.com/Jacksonnnnn/dna-computing/wiki/Software-Installation) \
 [Software Usage](https://github.com/Jacksonnnnn/dna-computing/wiki/Software-Usage-and-Notes) \
-[Example Usage and Interpretation](https://github.com/Jacksonnnnn/dna-computing/wiki/Example-Usage-and-Interpretation)
- \
+[Example Usage and Interpretation](https://github.com/Jacksonnnnn/dna-computing/wiki/Example-Usage-and-Interpretation) \
+\
 [Contributing to the Project](https://github.com/Jacksonnnnn/dna-computing/wiki/Contributing-to-the-Project) \
 [Program Documentation](https://github.com/Jacksonnnnn/dna-computing/wiki/Program-Documentation)
 
