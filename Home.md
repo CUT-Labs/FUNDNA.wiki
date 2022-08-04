@@ -2,11 +2,11 @@ Quick Links: \
 [University of Kentucky](https://uky.edu/) \
 [Project Website](http://salehi.engr.uky.edu/) \
  \
-[Software Installation]() \
-[Software Usage]() \
+[Software Installation](https://github.com/Jacksonnnnn/dna-computing/wiki/Software-Installation) \
+[Software Usage](https://github.com/Jacksonnnnn/dna-computing/wiki/Software-Usage-and-Notes) \
  \
-[Contributing to the Project]() \
-[Program Documentation]()
+[Contributing to the Project](https://github.com/Jacksonnnnn/dna-computing/wiki/Contributing-to-the-Project) \
+[Program Documentation](https://github.com/Jacksonnnnn/dna-computing/wiki/Program-Documentation)
 
 ***
 
