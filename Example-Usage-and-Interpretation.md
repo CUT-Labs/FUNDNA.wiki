@@ -1,11 +1,11 @@
 # Using the GUI:
 1. **Launch the Function Designer GUI**
-   - ![image](https://i.gyazo.com/1ccc10150e66977d1438574cc51ca266.png)
+   - ![image](https://user-images.githubusercontent.com/12401685/193466891-5bf5314b-98d8-44ff-a559-87c03e434e10.png)
 2. **Enter your function and its specifications**
    - Please make sure it fits the specifications on the [Software Usage and Notes Page](https://github.com/Jacksonnnnn/dna-computing/wiki/Software-Usage-and-Notes).
-   - ![image](https://user-images.githubusercontent.com/12401685/182915689-37ef8761-3d87-4293-8200-4e4f88c1b35b.png)
+   - ![image](https://user-images.githubusercontent.com/12401685/193466904-2ed62247-7365-428d-84e1-697efda3f91c.png)
 3. **Press "Calculate"**
-   - ![image](https://i.gyazo.com/ded78ca166477bcc0c9822512faf4ecd.png)
+   - ![image](https://user-images.githubusercontent.com/12401685/193466911-c1801b9a-5033-4675-8daf-5f32955eba26.png)
 
 # Interpreting Results:
 ### Expected results:
@@ -23,4 +23,4 @@
 
 * **An important note** is that this diagram shows using an AND gate with 1, which is essentially wasteful in most cases. Therefore, this 10-gate circuit diagram is really 8 gates. This is to be fixed in a later version, but please be cautious for as long as this note stays.
 
-![image](https://i.gyazo.com/8254e67c69f19d13c43508af96df578d.png)
+![image](https://user-images.githubusercontent.com/12401685/193466926-4aaca125-1cd9-4ef8-844a-546540e7d714.png)
