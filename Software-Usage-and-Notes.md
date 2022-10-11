@@ -1,7 +1,7 @@
 ## The Software
 In this GitHub Repository, there are several python files that are able to be executed to assist in generating Chemical Reaction Networks for a given function. Though functions are limited at the program's current state, it is a very useful tool for cross-checking any calculations.
 
-NOTE: "How to Use" video to come, there is an outdated one in the project folder called `~/how to use.mp4`. Feel free to use this, but note that some information may have changed and is incorrect or correct to a degree. To view, please download the video-- GitHub doesn't open .mp4 files. [Link to `~/How to Use.mp4`.](https://github.com/Jacksonnnnn/dna-computing/blob/main/how%20to%20use.mp4)
+NOTE: "How to Use" video to come, there is an outdated one in the project folder called `~/how to use.mp4`. Feel free to use this, but note that some information may have changed and is incorrect or correct to a degree. To view, please download the video-- GitHub doesn't open .mp4 files. [Link to `~/How to Use.mp4`.](https://github.com/CUT-Labs/FUNDNA/blob/main/how%20to%20use.mp4)
 
 #### Use and Important Notes
 At the moment, this program can only calculate functions whose Maclaurin series support the requirements for Horner's Rearrangement Rule and Double-NAND Expansion, as presented in the scholarly articles provided on the home page and in the footer. 
