@@ -7,8 +7,8 @@ Quick Links: \
 [Software Usage](https://github.com/CUT-Labs/FUNDNA/wiki/Software-Usage-and-Notes) \
 [Example Usage and Interpretation](https://github.com/CUT-Labs/FUNDNA/wiki/Example-Usage-and-Interpretation) \
 \
-[Contributing to the Project](https://github.com/Jacksonnnnn/CUT-Labs/FUNDNA/wiki/Contributing-to-the-Project) \
-[Program Documentation](https://github.com/Jacksonnnnn/CUT-Labs/FUNDNA/wiki/Program-Documentation)
+[Contributing to the Project](https://github.com/CUT-Labs/FUNDNA/wiki/Contributing-to-the-Project) \
+[Program Documentation](https://github.com/CUT-Labs/FUNDNA/wiki/Program-Documentation)
 
 ***
 <img src="https://i.gyazo.com/962a0a13ee9d910deacdea456f514f85.png" height=100px alt="University of Kentucky College of Engineering Logo"> <img src="https://i.gyazo.com/3611ee71a841be6b38765f68212c2577.png" height=100px alt="National Science Foundation (NSF) Logo">
